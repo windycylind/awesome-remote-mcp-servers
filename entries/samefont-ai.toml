@@ -1,0 +1,10 @@
+name = "SameFont AI"
+vendor = "SameFont AI"
+endpoint = "https://samefontai.com/mcp"
+transport = "streamable-http"
+auth = "none"
+docs_url = "https://github.com/windycylind/samefont-ai-mcp"
+category = "design"
+blurb = "Plans font-preserving image text edits, chooses edit or redaction workflows, estimates credit usage, and runs compliance checks."
+official = true
+maintainer = true
